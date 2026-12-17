@@ -26,8 +26,11 @@ namespace Pay_and_Bonus
                 string fieldName = inputTextBox == grossPayTextBox ? "總薪資" : "獎金";
                 MessageBox.Show(fieldName + "格式錯誤，請輸入大於或等於 0 的有效數字。", "輸入錯誤",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
-                inputTextBox.Focus();
-                inputTextBox.SelectAll();
+                grossPayTextBox.Clear();
+                bonusTextBox.Clear();
+                contributionLabel.Text = string.Empty;
+                grossPayTextBox.Focus();
+                grossPayTextBox.SelectAll();
                 return false;
             }
 
